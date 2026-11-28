@@ -1,0 +1,25 @@
+# Rev 3 firmware build and host tests - 2026-11-26
+arduino-cli: arduino-cli  Version: 1.5.1 Commit: 01f3d4f2b Date: 2026-06-05T10:22:15Z
+core: esp32:esp32    3.3.10   3.3.12 esp32
+FQBN: esp32:esp32:esp32 (ESP32 Dev Module), --warnings all
+sources (sha256):
+9999fabea5aac59284e924ed9bbf062cb50fec4001026035ded5eef1e0043f43  fan_controller/config.h
+5404240d677ce6e5598d3e994e4f84ab8f31c7bf1f344dff37718e6b30450894  fan_controller/fan_controller.ino
+3effcf944e153a7b093979ef76defccf22ee9c6bb2f59897fdc149218464966b  fan_controller/fan_logic.h
+aa3f0f5b9e763c255e1ca091e0bbd3457e815eac672d1ef60cc0b3b128738b4d  fan_controller/sensor_adapter.h
+7d2abb14d9068bc63bd4c1c15301a50e3b50d31554f9567963e914d14ca2b54e  fan_controller/sensor_sht40.h
+
+## ESP32 compile
+Le croquis utilise 309336 octets (23%) de l'espace de stockage de programmes. Le maximum est de 1310720 octets.
+Les variables globales utilisent 23540 octets (7%) de mémoire dynamique, ce qui laisse 304140 octets pour les variables locales. Le maximum est de 327680 octets.
+arduino-cli compile exit code: 0 (measured directly), compiler warnings: 0
+
+## Host unit tests (Apple clang via g++, -std=c++11 -Wall -Wextra -Werror)
+43 checks, 0 failures
+test_fan_logic exit code: 0
+28 checks, 0 failures
+test_sht40 exit code: 0
+13 checks, 0 failures
+test_sensor_adapter exit code: 0
+
+Note: sources re-hashed after the comment-only correction in fan_controller.ino (2026-11-26); recompiled: exit 0, 0 warnings.

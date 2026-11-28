@@ -1,0 +1,5 @@
+# Footprints that intentionally have NO 3D model, because no verified, licensed existing model could be obtained
+# (2026-11-27). tools/check_3d_models.py accepts exactly these; anything else without a model fails.
+# Format: footprint library ID | reason (details in README.md)
+EC_ESP32_FAN:Sensirion_SHT4x_DFN-4_1.5x1.5mm_P0.8mm | SHT40: KiCad 10 library has no SHT4x model; Sensirion points to SnapEDA (login required); none downloaded
+EC_ESP32_FAN:Fuse_Littelfuse-NANO2-451_453 | 0452 NANO2: KiCad 10 has no NANO2 model; Littelfuse site 403; pcb-3d.com model is 451/453 and all-rights-reserved

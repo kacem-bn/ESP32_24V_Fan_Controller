@@ -1,0 +1,1439 @@
+{
+ "version": 1,
+ "note": "PCB placement source for tools/build_rev3_pcb.py. Units mm, KiCad page coordinates (y down), rotation degrees CCW. Board origin top-left (100,100). DESIGN CANDIDATE: no enclosure or mechanical requirement exists; positions are a layout proposal. Rev 4 (2026-11-28): U4 eFuse block added in the 24 V domain between K1 and J2; hand-routed copper in manual_copper.",
+ "board": {
+  "x0": 100,
+  "y0": 99.5,
+  "x1": 200,
+  "y1": 176,
+  "corner_radius": 0,
+  "thickness": 1.6,
+  "copper_layers": 2
+ },
+ "domain_boundary_note": "24 V domain (+24V_IN, +24V_FUSED, +24V, RTN_24V, FAN_SW, FAN_POS, EF_IN and the U4 control nets EF_*) is kept >= 2.0 mm from every logic net (custom DRC rule in ESP32_24V_Fan_Controller_Rev4.kicad_dru).",
+ "parts": {
+  "U1": [
+   122.0,
+   124.13,
+   0
+  ],
+  "H1": [
+   104.0,
+   104.0,
+   0
+  ],
+  "H2": [
+   196.0,
+   104.0,
+   0
+  ],
+  "H3": [
+   104.0,
+   172.0,
+   0
+  ],
+  "H4": [
+   196.0,
+   172.0,
+   0
+  ],
+  "TP3": [
+   139.5,
+   103.5,
+   0
+  ],
+  "TP4": [
+   143.0,
+   103.5,
+   0
+  ],
+  "TP2": [
+   146.5,
+   103.5,
+   0
+  ],
+  "C2": [
+   140.0,
+   109.0,
+   0
+  ],
+  "D6": [
+   139.5,
+   115.5,
+   0
+  ],
+  "JP1": [
+   140.0,
+   120.0,
+   0
+  ],
+  "TP8": [
+   144.0,
+   121.3,
+   0
+  ],
+  "R1": [
+   139.5,
+   127.5,
+   0
+  ],
+  "R2": [
+   147.12,
+   131.5,
+   180
+  ],
+  "Q1": [
+   150.5,
+   129.5,
+   0
+  ],
+  "TP5": [
+   139.5,
+   137.5,
+   0
+  ],
+  "TP6": [
+   144.0,
+   137.5,
+   0
+  ],
+  "D1": [
+   145.0,
+   148.62,
+   90
+  ],
+  "K1": [
+   150.5,
+   150.0,
+   90
+  ],
+  "U3": [
+   174.0,
+   107.5,
+   180
+  ],
+  "C3": [
+   180.5,
+   107.5,
+   0
+  ],
+  "D5": [
+   172.0,
+   116.5,
+   0
+  ],
+  "F1": [
+   184.5,
+   123.0,
+   180
+  ],
+  "J1": [
+   194.5,
+   126.5,
+   90
+  ],
+  "D7": [
+   185.0,
+   130.0,
+   0
+  ],
+  "TP1": [
+   191.5,
+   133.5,
+   0
+  ],
+  "TP7": [
+   195.5,
+   133.5,
+   0
+  ],
+  "R6": [
+   170.0,
+   162.0,
+   0
+  ],
+  "J2": [
+   194.5,
+   163.0,
+   90
+  ],
+  "U2": [
+   104.2,
+   160.6,
+   90
+  ],
+  "R4": [
+   112.0,
+   170.0,
+   90
+  ],
+  "R5": [
+   117.0,
+   170.0,
+   90
+  ],
+  "C1": [
+   106.7,
+   157.6,
+   180
+  ],
+  "J4": [
+   131.0,
+   152.5,
+   0
+  ],
+  "R7": [
+   135.0,
+   153.5,
+   0
+  ],
+  "R8": [
+   135.0,
+   158.5,
+   0
+  ],
+  "U4": [
+   180.0,
+   146.0,
+   270
+  ],
+  "D8": [
+   184.5,
+   136.0,
+   180
+  ],
+  "C4": [
+   186.0,
+   140.0,
+   0
+  ],
+  "R11": [
+   181.3,
+   140.0,
+   180
+  ],
+  "R12": [
+   179.0,
+   140.2,
+   90
+  ],
+  "R10": [
+   176.6,
+   153.2,
+   270
+  ],
+  "R9": [
+   178.2,
+   153.2,
+   270
+  ],
+  "C6": [
+   179.8,
+   153.2,
+   270
+  ],
+  "D9": [
+   185.1,
+   153.5,
+   270
+  ],
+  "C5": [
+   188.6,
+   149.4,
+   90
+  ],
+  "TP9": [
+   171.5,
+   138.5,
+   0
+  ],
+  "TP10": [
+   192.2,
+   149.6,
+   0
+  ],
+  "TP11": [
+   181.0,
+   157.0,
+   0
+  ],
+  "TP12": [
+   174.4,
+   152.6,
+   0
+  ],
+  "TP13": [
+   174.4,
+   155.8,
+   0
+  ],
+  "TP14": [
+   179.5,
+   131.0,
+   0
+  ]
+ },
+ "slots": [
+  {
+   "why": "SHT40 thermal isolation (Sensirion design-in practice): slot above the sensor",
+   "x0": 101.0,
+   "y0": 155.0,
+   "x1": 109.5,
+   "y1": 156.0
+  },
+  {
+   "why": "SHT40 thermal isolation: slot on the right of the sensor",
+   "x0": 108.5,
+   "y0": 155.0,
+   "x1": 109.5,
+   "y1": 165.0
+  }
+ ],
+ "zones": [
+  {
+   "net": "GND",
+   "layer": "B.Cu",
+   "priority": 1,
+   "poly": [
+    [
+     100,
+     100
+    ],
+    [
+     166.4,
+     100
+    ],
+    [
+     166.4,
+     139.5
+    ],
+    [
+     147,
+     139.5
+    ],
+    [
+     147,
+     176
+    ],
+    [
+     100,
+     176
+    ]
+   ]
+  },
+  {
+   "net": "RTN_24V",
+   "layer": "B.Cu",
+   "poly": [
+    [
+     168.4,
+     100
+    ],
+    [
+     200,
+     100
+    ],
+    [
+     200,
+     176
+    ],
+    [
+     149,
+     176
+    ],
+    [
+     149,
+     141.5
+    ],
+    [
+     168.4,
+     141.5
+    ]
+   ]
+  },
+  {
+   "net": "EF_RTN",
+   "layer": "B.Cu",
+   "priority": 2,
+   "solid": true,
+   "poly": [
+    [
+     176.6,
+     137.6
+    ],
+    [
+     183.2,
+     137.6
+    ],
+    [
+     183.2,
+     157.6
+    ],
+    [
+     173.0,
+     157.6
+    ],
+    [
+     173.0,
+     151.2
+    ],
+    [
+     176.6,
+     151.2
+    ]
+   ],
+   "why": "Rev 4: U4 RTN plane (TI: RTN must be a copper plane or island; PowerPAD soldered to it with vias). Separate from RTN_24V: TI forbids RTN-GND connection"
+  }
+ ],
+ "keepouts": [
+  {
+   "why": "no copper pour in the SHT40 peninsula (Sensirion: no copper under the sensor other than the pin pads)",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     100,
+     156
+    ],
+    [
+     108.5,
+     156
+    ],
+    [
+     108.5,
+     165
+    ],
+    [
+     100,
+     165
+    ]
+   ],
+   "tracks": false,
+   "vias": false,
+   "pour": true
+  },
+  {
+   "why": "no tracks or vias between the SHT40 pad rows (under the body) on either layer",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     103.45,
+     160.2
+    ],
+    [
+     104.95,
+     160.2
+    ],
+    [
+     104.95,
+     161.0
+    ],
+    [
+     103.45,
+     161.0
+    ]
+   ],
+   "tracks": true,
+   "vias": true,
+   "pour": true
+  },
+  {
+   "why": "no tracks or vias on B.Cu under the SHT40 package",
+   "layers": [
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     103.2,
+     159.55
+    ],
+    [
+     105.2,
+     159.55
+    ],
+    [
+     105.2,
+     161.65
+    ],
+    [
+     103.2,
+     161.65
+    ]
+   ],
+   "tracks": true,
+   "vias": true,
+   "pour": true
+  },
+  {
+   "why": "H1 M3 hole: no copper pour within 4.0 mm of the centre (8 mm free ring for a 7 mm DIN 125 washer / 5.5-5.7 mm screw head or metal standoff), so mounting hardware cannot touch GND or RTN_24V copper and bridge the isolated domains through a metal chassis. Added 2026-11-27 (pre-fab verification)",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     108.0,
+     104.796
+    ],
+    [
+     107.391,
+     106.266
+    ],
+    [
+     106.266,
+     107.391
+    ],
+    [
+     104.796,
+     108.0
+    ],
+    [
+     103.204,
+     108.0
+    ],
+    [
+     101.734,
+     107.391
+    ],
+    [
+     100.609,
+     106.266
+    ],
+    [
+     100.0,
+     104.796
+    ],
+    [
+     100.0,
+     103.204
+    ],
+    [
+     100.609,
+     101.734
+    ],
+    [
+     101.734,
+     100.609
+    ],
+    [
+     103.204,
+     100.0
+    ],
+    [
+     104.796,
+     100.0
+    ],
+    [
+     106.266,
+     100.609
+    ],
+    [
+     107.391,
+     101.734
+    ],
+    [
+     108.0,
+     103.204
+    ]
+   ],
+   "tracks": false,
+   "vias": false,
+   "pour": true
+  },
+  {
+   "why": "H2 M3 hole: no copper pour within 4.0 mm of the centre (8 mm free ring for a 7 mm DIN 125 washer / 5.5-5.7 mm screw head or metal standoff), so mounting hardware cannot touch GND or RTN_24V copper and bridge the isolated domains through a metal chassis. Added 2026-11-27 (pre-fab verification)",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     200.0,
+     104.796
+    ],
+    [
+     199.391,
+     106.266
+    ],
+    [
+     198.266,
+     107.391
+    ],
+    [
+     196.796,
+     108.0
+    ],
+    [
+     195.204,
+     108.0
+    ],
+    [
+     193.734,
+     107.391
+    ],
+    [
+     192.609,
+     106.266
+    ],
+    [
+     192.0,
+     104.796
+    ],
+    [
+     192.0,
+     103.204
+    ],
+    [
+     192.609,
+     101.734
+    ],
+    [
+     193.734,
+     100.609
+    ],
+    [
+     195.204,
+     100.0
+    ],
+    [
+     196.796,
+     100.0
+    ],
+    [
+     198.266,
+     100.609
+    ],
+    [
+     199.391,
+     101.734
+    ],
+    [
+     200.0,
+     103.204
+    ]
+   ],
+   "tracks": false,
+   "vias": false,
+   "pour": true
+  },
+  {
+   "why": "H3 M3 hole: no copper pour within 4.0 mm of the centre (8 mm free ring for a 7 mm DIN 125 washer / 5.5-5.7 mm screw head or metal standoff), so mounting hardware cannot touch GND or RTN_24V copper and bridge the isolated domains through a metal chassis. Added 2026-11-27 (pre-fab verification)",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     108.0,
+     172.796
+    ],
+    [
+     107.391,
+     174.266
+    ],
+    [
+     106.266,
+     175.391
+    ],
+    [
+     104.796,
+     176.0
+    ],
+    [
+     103.204,
+     176.0
+    ],
+    [
+     101.734,
+     175.391
+    ],
+    [
+     100.609,
+     174.266
+    ],
+    [
+     100.0,
+     172.796
+    ],
+    [
+     100.0,
+     171.204
+    ],
+    [
+     100.609,
+     169.734
+    ],
+    [
+     101.734,
+     168.609
+    ],
+    [
+     103.204,
+     168.0
+    ],
+    [
+     104.796,
+     168.0
+    ],
+    [
+     106.266,
+     168.609
+    ],
+    [
+     107.391,
+     169.734
+    ],
+    [
+     108.0,
+     171.204
+    ]
+   ],
+   "tracks": false,
+   "vias": false,
+   "pour": true
+  },
+  {
+   "why": "H4 M3 hole: no copper pour within 4.0 mm of the centre (8 mm free ring for a 7 mm DIN 125 washer / 5.5-5.7 mm screw head or metal standoff), so mounting hardware cannot touch GND or RTN_24V copper and bridge the isolated domains through a metal chassis. Added 2026-11-27 (pre-fab verification)",
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     200.0,
+     172.796
+    ],
+    [
+     199.391,
+     174.266
+    ],
+    [
+     198.266,
+     175.391
+    ],
+    [
+     196.796,
+     176.0
+    ],
+    [
+     195.204,
+     176.0
+    ],
+    [
+     193.734,
+     175.391
+    ],
+    [
+     192.609,
+     174.266
+    ],
+    [
+     192.0,
+     172.796
+    ],
+    [
+     192.0,
+     171.204
+    ],
+    [
+     192.609,
+     169.734
+    ],
+    [
+     193.734,
+     168.609
+    ],
+    [
+     195.204,
+     168.0
+    ],
+    [
+     196.796,
+     168.0
+    ],
+    [
+     198.266,
+     168.609
+    ],
+    [
+     199.391,
+     169.734
+    ],
+    [
+     200.0,
+     171.204
+    ]
+   ],
+   "tracks": false,
+   "vias": false,
+   "pour": true
+  },
+  {
+   "why": "Rev 4: keep auto-routed tracks off the B.Cu EF_RTN island (vias allowed; pours allowed)",
+   "layers": [
+    "B.Cu"
+   ],
+   "poly": [
+    [
+     176.6,
+     137.6
+    ],
+    [
+     183.2,
+     137.6
+    ],
+    [
+     183.2,
+     157.6
+    ],
+    [
+     173.0,
+     157.6
+    ],
+    [
+     173.0,
+     151.2
+    ],
+    [
+     176.6,
+     151.2
+    ]
+   ],
+   "tracks": true,
+   "vias": false,
+   "pour": false
+  }
+ ],
+ "silk": [
+  {
+   "text": "ESP32 24V FAN CTRL REV4 - DESIGN CANDIDATE - NOT FOR FAB",
+   "x": 150,
+   "y": 174.3,
+   "size": 1.0
+  },
+  {
+   "text": "24V DOMAIN (RTN_24V)",
+   "x": 170,
+   "y": 169.5,
+   "size": 1.0
+  },
+  {
+   "text": "LOGIC (GND)",
+   "x": 140,
+   "y": 170,
+   "size": 1.0
+  },
+  {
+   "text": "J1 1=+24V 2=RTN",
+   "x": 193.0,
+   "y": 136.8,
+   "size": 0.8
+  },
+  {
+   "text": "J2 FAN 1=+ 2=-",
+   "x": 192,
+   "y": 168.8,
+   "size": 0.8
+  },
+  {
+   "text": "JP1 out for USB if no D3",
+   "x": 155.5,
+   "y": 121.0,
+   "size": 0.8
+  },
+  {
+   "text": "J4 1=GND 2=TX 3=RX 4=EN 5=IO0",
+   "x": 131,
+   "y": 167,
+   "size": 0.8
+  },
+  {
+   "text": "R6 DNP - FITTING R6 DEFEATS FAN PROTECTION",
+   "x": 172,
+   "y": 165.0,
+   "size": 0.8
+  },
+  {
+   "text": "U4 PAD = EF_RTN",
+   "x": 180.5,
+   "y": 159.6,
+   "size": 0.8
+  },
+  {
+   "text": "R10 R9 C6",
+   "x": 178.2,
+   "y": 158.6,
+   "size": 0.8
+  },
+  {
+   "text": "C5",
+   "x": 188.6,
+   "y": 145.3,
+   "size": 0.8
+  }
+ ],
+ "ref_text": {
+  "C1": [
+   104.2,
+   164.2
+  ],
+  "J1": [
+   194.5,
+   116.8
+  ],
+  "U1": [
+   105.0,
+   124.13
+  ],
+  "D8": [
+   179.4,
+   133.9
+  ],
+  "R11": [
+   182.0,
+   138.4
+  ]
+ },
+ "manual_copper": {
+  "why": "Rev 4 (2026-11-28): the U4 block (0.65 mm pitch) is routed by hand from this list; the grid router cannot meet the 24 V clearances between fine-pitch pins. Coordinates = pad centres from the footprints at the parts' positions (checked by tools/check_u4_block.py).",
+  "manual_nets": [
+   "EF_IN",
+   "EF_RTN",
+   "EF_OVP",
+   "EF_ILIM",
+   "EF_IMON",
+   "EF_DVDT",
+   "EF_FLT",
+   "FAN_POS"
+  ],
+  "skip_router_pads": [
+   "U4.9",
+   "C4.2",
+   "C5.2",
+   "D9.2"
+  ],
+  "tracks": [
+   {
+    "net": "EF_IN",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      184.5,
+      136.0
+     ],
+     [
+      184.5,
+      140.0
+     ],
+     [
+      181.95,
+      140.0
+     ],
+     [
+      181.95,
+      141.8
+     ]
+    ]
+   },
+   {
+    "net": "EF_IN",
+    "w": 0.6,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      181.95,
+      141.8
+     ],
+     [
+      181.95,
+      143.1
+     ]
+    ]
+   },
+   {
+    "net": "EF_OVP",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.675,
+      143.1
+     ],
+     [
+      179.675,
+      141.2
+     ],
+     [
+      179.0,
+      141.025
+     ]
+    ]
+   },
+   {
+    "net": "EF_OVP",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.675,
+      141.2
+     ],
+     [
+      180.475,
+      140.4
+     ],
+     [
+      180.475,
+      140.0
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      180.975,
+      143.1
+     ],
+     [
+      180.975,
+      144.8
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.025,
+      143.1
+     ],
+     [
+      179.025,
+      144.8
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      177.725,
+      143.1
+     ],
+     [
+      177.725,
+      144.8
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.4,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.0,
+      139.375
+     ],
+     [
+      179.0,
+      138.3
+     ]
+    ]
+   },
+   {
+    "net": "EF_IMON",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      178.375,
+      148.9
+     ],
+     [
+      178.375,
+      150.4
+     ],
+     [
+      176.6,
+      152.0
+     ],
+     [
+      176.6,
+      152.375
+     ]
+    ]
+   },
+   {
+    "net": "EF_IMON",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      176.6,
+      152.375
+     ],
+     [
+      174.4,
+      152.6
+     ]
+    ]
+   },
+   {
+    "net": "EF_ILIM",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.025,
+      148.9
+     ],
+     [
+      179.025,
+      150.8
+     ],
+     [
+      178.2,
+      151.6
+     ],
+     [
+      178.2,
+      152.375
+     ]
+    ]
+   },
+   {
+    "net": "EF_DVDT",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.675,
+      148.9
+     ],
+     [
+      179.675,
+      151.6
+     ],
+     [
+      179.8,
+      151.8
+     ],
+     [
+      179.8,
+      152.425
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.4,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      176.6,
+      154.025
+     ],
+     [
+      179.8,
+      153.975
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.4,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      177.4,
+      154.0
+     ],
+     [
+      177.4,
+      155.2
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.4,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      179.0,
+      154.0
+     ],
+     [
+      179.0,
+      155.2
+     ]
+    ]
+   },
+   {
+    "net": "EF_RTN",
+    "w": 0.4,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      176.6,
+      154.025
+     ],
+     [
+      175.2,
+      155.4
+     ],
+     [
+      174.4,
+      155.8
+     ]
+    ]
+   },
+   {
+    "net": "EF_FLT",
+    "w": 0.25,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      180.975,
+      148.9
+     ],
+     [
+      180.975,
+      156.2
+     ],
+     [
+      181.0,
+      157.0
+     ]
+    ]
+   },
+   {
+    "net": "FAN_POS",
+    "w": 0.6,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      181.95,
+      148.9
+     ],
+     [
+      181.95,
+      150.6
+     ]
+    ]
+   },
+   {
+    "net": "FAN_POS",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      181.95,
+      150.6
+     ],
+     [
+      182.7,
+      151.35
+     ],
+     [
+      190.4,
+      151.35
+     ],
+     [
+      190.4,
+      163.0
+     ],
+     [
+      194.5,
+      163.0
+     ]
+    ]
+   },
+   {
+    "net": "FAN_POS",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      190.4,
+      151.35
+     ],
+     [
+      192.2,
+      151.35
+     ],
+     [
+      192.2,
+      149.6
+     ]
+    ]
+   },
+   {
+    "net": "FAN_POS",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      177.62,
+      162.0
+     ],
+     [
+      178.62,
+      163.0
+     ],
+     [
+      190.4,
+      163.0
+     ]
+    ]
+   },
+   {
+    "net": "RTN_24V",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      187.475,
+      140.0
+     ],
+     [
+      188.6,
+      140.0
+     ]
+    ]
+   },
+   {
+    "net": "RTN_24V",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      188.6,
+      147.925
+     ],
+     [
+      188.6,
+      146.6
+     ]
+    ]
+   },
+   {
+    "net": "RTN_24V",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      185.1,
+      155.65
+     ],
+     [
+      185.1,
+      157.6
+     ]
+    ]
+   },
+   {
+    "net": "FAN_POS",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      188.6,
+      151.35
+     ],
+     [
+      188.6,
+      150.875
+     ]
+    ]
+   },
+   {
+    "net": "RTN_24V",
+    "w": 0.6,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      177.6,
+      149.4
+     ],
+     [
+      176.9,
+      150.1
+     ]
+    ]
+   },
+   {
+    "net": "RTN_24V",
+    "w": 1.0,
+    "layer": "F.Cu",
+    "pts": [
+     [
+      176.9,
+      150.1
+     ],
+     [
+      175.9,
+      150.1
+     ]
+    ]
+   }
+  ],
+  "vias": [
+   {
+    "net": "EF_RTN",
+    "x": 179.0,
+    "y": 138.3
+   },
+   {
+    "net": "EF_RTN",
+    "x": 177.4,
+    "y": 155.2
+   },
+   {
+    "net": "EF_RTN",
+    "x": 179.0,
+    "y": 155.2
+   },
+   {
+    "net": "RTN_24V",
+    "x": 175.9,
+    "y": 150.1
+   },
+   {
+    "net": "RTN_24V",
+    "x": 188.6,
+    "y": 140.0
+   },
+   {
+    "net": "RTN_24V",
+    "x": 188.6,
+    "y": 146.6
+   },
+   {
+    "net": "RTN_24V",
+    "x": 185.1,
+    "y": 157.6
+   }
+  ]
+ },
+ "ref_hide": [
+  "R9",
+  "R10",
+  "C6",
+  "C5"
+ ]
+}

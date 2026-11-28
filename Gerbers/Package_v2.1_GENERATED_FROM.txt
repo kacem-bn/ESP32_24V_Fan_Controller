@@ -1,0 +1,38 @@
+Rev 4 Gerber/drill package v2.1 - provenance
+Date: 2026-11-29
+Tool: KiCad 10.0.6 (kicad-cli)
+
+Change from v2: one front-silkscreen text added to the board, nothing else.
+  gr_text "DESIGNED BY KACEM BEN MESSAOUD", layer F.SilkS, at (168.8, 171.8) mm, 0 deg,
+  KiCad default stroke font, 1.0 x 1.0 mm, stroke 0.15 mm (same as the board title text).
+  No copper, routing, zone, footprint, pad, drill, mask, paste or outline change.
+  No schematic or BOM change. D8 remains onsemi MUR220G.
+
+Source files
+board  f7a706867ee72e2ebd60052380d05802d23b63fce98d2346999b14cd8aa03c94  ESP32_24V_Fan_Controller_Rev4.kicad_pcb
+schem  18a94dfe09fa0db1648f5dd25e99c6dfc22689d94188b92f1dcf82113a5b36d4  ESP32_24V_Fan_Controller_Rev4.kicad_sch  (unchanged from v2)
+v2 board this was derived from: 87bce66abc90404e3e72c89a7504026f1a2c611f78f5e2506d6550090e5bbb80 (11 added lines, 0 removed)
+
+Export commands (identical to the v2 package script)
+  kicad-cli pcb export gerbers -l F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts --subtract-soldermask
+  kicad-cli pcb export drill --format excellon --excellon-separate-th --generate-map --map-format pdf
+
+Package files
+  Replaced : ESP32_24V_Fan_Controller_Rev4-F_Silkscreen.gto
+             707ef81df7dceb97c564dfef4110fc09d82bb3f6474d4a9f9c6e7e945645f3c9
+             (v2: 04a802dbbda0603265eb012d77126e4c50f2658c4dd78b9e1833985eb26c68eb)
+             Diff against v2: 464 stroke lines added, inside x 155.06..182.59 mm, y 171.25..172.25 mm;
+             no line removed except the two creation-date lines.
+  Unchanged: the other 9 Gerber/job files, PTH.drl, NPTH.drl and both drill-map PDFs are the v2 files,
+             byte-identical (they match Package_v2_MANIFEST.sha256). A re-export from the v2.1 board
+             reproduces all of them apart from the creation-date lines.
+  Archive  : ESP32_24V_Fan_Controller_Rev4_Gerber_Drill_v2.1.zip  (replaces ..._v2.zip)
+             9d5b43d2ced7a44405601c7590571d36f09c6230823db415255408e4357c08b8
+             Same 12 members as v2; each member is byte-identical to the loose file in this folder.
+
+Checks on the v2.1 board
+  DRC (--severity-all --schematic-parity): 0 violations, 0 unconnected items, 0 parity issues.
+
+Not regenerated (documentation, not fabrication inputs; they do not show the credit text):
+  Documentation/ESP32_24V_Fan_Controller_Rev4_PCB_layers.pdf
+  Assembly/Assembly_Drawings/Rev4_assembly_top_silk_fab.pdf

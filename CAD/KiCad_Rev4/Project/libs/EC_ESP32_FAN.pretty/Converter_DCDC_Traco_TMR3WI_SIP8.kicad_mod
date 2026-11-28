@@ -1,0 +1,53 @@
+(footprint "Converter_DCDC_Traco_TMR3WI_SIP8"
+	(version 20260206)
+	(generator "project-local written 2026-11-25 from Traco TMR 3WI datasheet rev 7 Aug 2025 p.4")
+	(layer "F.Cu")
+	(descr "Traco TMR 3WI series SIP-8, pins 1,2,3,5,6,7,8 (pin 4 absent). Pitch 2.54 mm along one row with a 5.08 mm gap between pins 3 and 5 (datasheet bottom view: 2.0 | 2.54 | 2.54 | 5.08 | 2.54 ...). Body 21.8 x 9.2 mm, height 11.2 mm, pin 0.50 x 0.25 mm (diagonal 0.56 mm). Pad 1.6 mm round, drill 0.8 mm are PROVISIONAL (pin-to-hole clearance choice, not a manufacturer land pattern). Body outline 2026-11-27: pin row 3.2 mm from one long side and 6.0 mm from the other per the TRACO TMR 3WI outline drawing (Rev. 2022-06-14); the marked front face (pin-1 circle) on footprint +y, consistent with the first-angle drawing layout and with the KiCad library TRACO TMR model and TMR4/TMR2 footprints. Courtyard = body + 0.5 mm. Confirm on a real part (T12). Pinout: 1 -Vin, 2 +Vin, 3 Remote, 5 NC, 6 +Vout, 7 -Vout, 8 NC.")
+	(tags "Traco TMR3WI SIP-8 DC-DC converter PROVISIONAL")
+	(property "Reference" "REF**"
+		(at 8.89 -6.8 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_Traco_TMR3WI_SIP8"
+		(at 8.89 7.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect (start -2.0 -3.2) (end 19.8 6.0) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS"))
+	(fp_circle (center -1.2 5.2) (end -0.9 5.2) (stroke (width 0.12) (type solid)) (fill yes) (layer "F.SilkS"))
+	(fp_rect (start -2.5 -3.7) (end 20.3 6.5) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(fp_rect (start -2.0 -3.2) (end 19.8 6.0) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+	(fp_text user "${REFERENCE}" (at 8.89 0.5 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(pad "1" thru_hole rect (at 0 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "2" thru_hole circle (at 2.54 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "3" thru_hole circle (at 5.08 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "5" thru_hole circle (at 10.16 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "6" thru_hole circle (at 12.7 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "7" thru_hole circle (at 15.24 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(pad "8" thru_hole circle (at 17.78 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask"))
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TMR-xxxx_THT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,2 @@
+board  87bce66abc90404e3e72c89a7504026f1a2c611f78f5e2506d6550090e5bbb80  ESP32_24V_Fan_Controller_Rev4.kicad_pcb
+schem  18a94dfe09fa0db1648f5dd25e99c6dfc22689d94188b92f1dcf82113a5b36d4  ESP32_24V_Fan_Controller_Rev4.kicad_sch

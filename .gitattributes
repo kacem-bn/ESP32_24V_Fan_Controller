@@ -1,0 +1,16 @@
+# Keep CAD and manufacturing files byte-exact (SHA256SUMS.txt) on every platform
+*.kicad_pcb  -text
+*.kicad_sch  -text
+*.kicad_pro  -text
+*.kicad_dru  -text
+*.kicad_sym  -text
+*.kicad_mod  -text
+*-lib-table  -text
+*.g[a-z][a-z0-9] -text
+*.gm1        -text
+*.gbrjob     -text
+*.drl        -text
+*.csv        -text
+*.step       binary
+*.pdf        binary
+*.zip        binary

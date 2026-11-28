@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# KiCad local / per-user state
+*.kicad_prl
+.history/
+*-backups/
+fp-info-cache
+*.lck
+~*.lck
+\#auto_saved_files#
+_autosave-*
+*-save.kicad_pcb
+*-save.kicad_sch
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.000
+
+# Build outputs
+build/
+*.bin
+*.elf
+*.o

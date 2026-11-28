@@ -1,0 +1,23 @@
+(version 1)
+# Rev 4 custom design rules (2026-11-28; Rev 3 rules of 2026-11-26 plus the U4 block). DESIGN CANDIDATE - NOT FOR FAB -
+# fabricator rules not yet known (R3-15).
+# Functional separation between the 24 V domain (net classes PWR24 and EF_CTL) and the isolated logic domain (net classes
+# PWR5, I2C, LOGIC = everything on the TMR 3-2411WI output side). 2.0 mm is a project choice, far above IPC-2221B B2
+# for <= 50 V; it is NOT a safety creepage/clearance claim (the converter insulation is functional only).
+# Unconnected pins (net class Default) are deliberately not in the rule.
+(rule "isolation_24V_to_logic"
+  (condition "(A.NetClass == 'PWR24' || A.NetClass == 'EF_CTL') && (B.NetClass == 'PWR5' || B.NetClass == 'I2C' || B.NetClass == 'LOGIC')")
+  (constraint clearance (min 2.0mm)))
+(rule "pwr24_track_width"
+  (condition "A.NetClass == 'PWR24' && A.Type == 'Track'")
+  (constraint track_width (min 1.0mm)))
+# Rev 4: U4 TPS26600PWPR (HTSSOP-16, 0.65 mm pitch, 0.45 mm pads -> 0.20 mm pad gap set by TI's own land pattern).
+# Inside U4's courtyard the 24 V clearance (0.3 mm) cannot be met between adjacent pins; TI's package is rated
+# IN/OUT -60..62 V with this pitch. Allowed minimum there: 0.19 mm. PWR24 necks onto the pins may be 0.6 mm wide.
+# Zones are excluded: the EF_RTN island and the RTN_24V pour keep the normal 0.3 mm everywhere.
+(rule "U4_fine_pitch_clearance"
+  (condition "A.Type != 'Zone' && B.Type != 'Zone' && A.intersectsCourtyard('U4') && B.intersectsCourtyard('U4')")
+  (constraint clearance (min 0.19mm)))
+(rule "U4_pin_necks"
+  (condition "A.NetClass == 'PWR24' && A.Type == 'Track' && A.intersectsCourtyard('U4')")
+  (constraint track_width (min 0.6mm)))

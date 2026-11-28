@@ -1,0 +1,37 @@
+(footprint "Sensirion_SHT4x_DFN-4_1.5x1.5mm_P0.8mm"
+	(version 20260206)
+	(generator "project-local written 2026-11-25, description updated 2026-11-26")
+	(layer "F.Cu")
+	(descr "Sensirion SHT4x (SHT40-AD1B) DFN-4 1.5 x 1.5 x 0.5 mm, project-local. VERIFIED 2026-11-26 against Sensirion SHT4x datasheet v7.3 (June 2026, 01_Reference_Datasheets/04_Sensors) Figure 17 (land pattern: pads 0.5 x 0.3 mm, 1.4 mm horizontal and 0.8 mm vertical centre pitch, pad outer edge 0.2 mm beyond the 1.5 mm body) and Figure 18 (transparent top view: 1 SDA upper left, 2 SCL lower left, 3 VDD lower right, 4 VSS upper right; die pad not connected); Sensirion requires no copper under the sensor other than at the pin pads (no centre pad). Pad geometry identical to KiCad 10 stock Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad. Mask/paste follow the board setup. Stencil and assembly process NOT defined (R3-29); not approved for fabrication.")
+	(tags "Sensirion SHT40 SHT4x DFN-4 1.5x1.5 humidity temperature sensor")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "SHT40-AD1B"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect (start -0.75 -0.75) (end 0.75 0.75) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+	(fp_circle (center -0.45 -0.45) (end -0.40 -0.45) (stroke (width 0.05) (type solid)) (fill yes) (layer "F.Fab"))
+	(fp_line (start -1.15 -0.85) (end -1.15 -0.65) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_rect (start -1.25 -0.95) (end 1.25 0.95) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(pad "1" smd rect (at -0.7 -0.4) (size 0.5 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
+	(pad "2" smd rect (at -0.7 0.4) (size 0.5 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
+	(pad "3" smd rect (at 0.7 0.4) (size 0.5 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
+	(pad "4" smd rect (at 0.7 -0.4) (size 0.5 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
+	(embedded_fonts no)
+)
